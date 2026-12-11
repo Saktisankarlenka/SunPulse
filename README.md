@@ -67,6 +67,12 @@ The system monitors solar panel voltage, current, power, light intensity, and te
 | Solar Panel | Renewable energy source |
 | 220Ω Resistor | External load |
 
+## 🔌 Circuit Diagram – Raspberry Pi Pico W
+
+The following diagram illustrates the complete SunPulse hardware connections, including the Raspberry Pi Pico W, INA219, BH1750, DS18B20, OLED display, LEDs, buzzer and solar panel.
+
+![SunPulse Pico W Wiring Diagram](images/SunPulse%20Pico%20W%20Wiring%20Diagram.png)
+
 ## 4. Pin Configuration
 
 | Component | Pico W Pin |
