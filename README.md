@@ -5,21 +5,43 @@
 SunPulse is an IoT-based solar photovoltaic (PV) monitoring system developed using the Raspberry Pi Pico W and MicroPython.
 
 The system monitors solar panel voltage, current, power, light intensity, and temperature in real time. It uses predefined threshold values to identify abnormal operating conditions and provides alerts through an OLED display, LEDs, buzzer, and Telegram notifications.
-
 ## 📸 Project Gallery
 
-### Hardware Setup
-![Model Picture 1](Model_picture1.jpeg)
-![Model Picture 2](Model_picture2.jpeg)
+### 🔧 Hardware Setup
 
-### System Performance
-![Normal Performance](Normal_performance_oled_readings.jpeg)
-![Low Performance](Low_performance_oled_readings.jpeg)
-![Panel Disconnected](pannel_disconnected_oled_readings.jpeg)
+<p align="center">
+  <img src="images/Model_picture1.jpeg" width="48%" alt="SunPulse Hardware Setup 1">
+  <img src="images/Model_picture2.jpeg" width="48%" alt="SunPulse Hardware Setup 2">
+</p>
 
-### Telegram Notifications
-![Telegram Alert](Telegram_msg.jpeg)
-![Telegram Notification](Telegram_msg3.jpeg)
+### ⚡ Solar Panel Performance Monitoring
+
+**Normal Performance**
+
+<p align="center">
+  <img src="images/Normal_performance_oled_reading.jpeg" width="65%" alt="Normal Performance">
+</p>
+
+**Low Performance**
+
+<p align="center">
+  <img src="images/Low_performance_oled_reading.jpeg" width="65%" alt="Low Performance">
+</p>
+
+**Panel Disconnected**
+
+<p align="center">
+  <img src="images/pannel_disconnected_oled_reading.jpeg" width="65%" alt="Panel Disconnected">
+</p>
+
+### 📱 Telegram Notifications
+
+<p align="center">
+  <img src="images/Telegram_msg.jpeg" width="48%" alt="Telegram Notification 1">
+  <img src="images/Telegram_msg%20(2).jpeg" width="48%" alt="Telegram Notification 2">
+  <img src="images/Telegram_msg3.jpeg" width="48%" alt="Telegram Notification 3">
+</p>
+
 
 ## 2. Objectives
 
