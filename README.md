@@ -6,6 +6,21 @@ SunPulse is an IoT-based solar photovoltaic (PV) monitoring system developed usi
 
 The system monitors solar panel voltage, current, power, light intensity, and temperature in real time. It uses predefined threshold values to identify abnormal operating conditions and provides alerts through an OLED display, LEDs, buzzer, and Telegram notifications.
 
+## 📸 Project Gallery
+
+### Hardware Setup
+![Model Picture 1](Model_picture1.jpeg)
+![Model Picture 2](Model_picture2.jpeg)
+
+### System Performance
+![Normal Performance](Normal_performance_oled_readings.jpeg)
+![Low Performance](Low_performance_oled_readings.jpeg)
+![Panel Disconnected](pannel_disconnected_oled_readings.jpeg)
+
+### Telegram Notifications
+![Telegram Alert](Telegram_msg.jpeg)
+![Telegram Notification](Telegram_msg3.jpeg)
+
 ## 2. Objectives
 
 - Monitor solar panel electrical parameters.
